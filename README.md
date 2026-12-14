@@ -103,7 +103,6 @@ DevOps Engineer with **4.5+ years of experience** designing, automating and supp
 | [GitOps with ArgoCD and Helm](https://github.com/Chaitanya-Alahari/argocd-helm-gitops) | Helm chart with dev and prod values, deployed and rolled back by ArgoCD | Kubernetes, Helm, ArgoCD |
 | [Kubernetes Best Practices](https://github.com/Chaitanya-Alahari/k8s-manifests) | Deployment, Service, Ingress, HPA and PodDisruptionBudget examples | Kubernetes |
 
-*(Replace `Chaitanya-Alahari` and the project names with your real repositories. Delete any row you haven't published yet.)*
 
 ---
 
